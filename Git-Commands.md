@@ -49,7 +49,7 @@ Note that forks and pull requests are both GitHub specific features.
 **Do**
 * make smaller, logically self-contained commits
 * write nice commit messages, with a concise subject line and a useful description of what change is being made and why
-* If you think you screwed up a repository (yours or a shared one), STOP and ask for help on devel@open-mpi.org. Many Git operations are reversible if you don't take too many steps in the wrong direction.
+* If you think you screwed up a repository (yours or a shared one), STOP. Many Git operations are reversible if you don't take too many steps in the wrong direction.
 * run git gc on your repository periodically, it will speed up many operations and shrink the space consumed on disk by your .git directory
 
 
