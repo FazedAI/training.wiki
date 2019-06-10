@@ -32,7 +32,8 @@ When merging a branch back into master, there is the possibility for merge confl
 * git merge <name> : merge branch name into current working branch (normally master)
 
 Any version of a repository that is not stored locally on a device is called a remote. Origin is used to refer to the remote from which the local repository was originally downloaded from.
-Some Git commands related to remotes:
+
+**Some Git commands related to remotes:**
 * git fetch : download all of the latest commits from a remote to a local device
 * git merge origin/master : merge origin/master, which is the remote version of a repository normally downloaded with git 
   fetch, into the local, preexisiting master branch
